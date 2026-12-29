@@ -1,0 +1,73 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ABC College Admission 2026</title>
+  <style>
+    body { font-family: serif; max-width: 700px; margin: auto; }
+    header, footer { background: #16247d; color: white; text-align: center; padding: 15px; }
+    main { padding: 10px 50px; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+    th, td { border: 1px solid #888; padding: 6px; }
+    th { background: #e6e8f0; }
+    input, textarea { display: block; margin: 5px 0 12px; width: 250px; }
+    textarea { width: 90%; height: 50px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ABC College Admission 2026</h1>
+  </header>
+
+  <main>
+    <h2>Courses and Fees</h2>
+    <table>
+      <caption><strong>Available Courses</strong></caption>
+      <tr>
+        <th scope="col">Course</th>
+        <th scope="col">Seats</th>
+        <th scope="col">Fees</th>
+      </tr>
+      <tr>
+        <td>B.Tech CSE</td>
+        <td>120</td>
+        <td>&#8377;90,000</td>
+      </tr>
+      <tr>
+        <td>BCA</td>
+        <td>60</td>
+        <td>&#8377;45,000</td>
+      </tr>
+    </table>
+
+    <form>
+      <fieldset>
+        <legend>Application Form</legend>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="course">Course:</label>
+        <select id="course" style="display:block; margin: 5px 0 12px;">
+          <option>B.Tech CSE</option>
+          <option>BCA</option>
+        </select>
+
+        <label for="stmt">Statement:</label>
+        <textarea id="stmt" required></textarea>
+
+        <button type="submit">Apply</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ABC College</p>
+  </footer>
+
+</body>
+</html>
